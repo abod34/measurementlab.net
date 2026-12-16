@@ -654,6 +654,7 @@ Preview builds (`PUBLIC_PREVIEW=true`) are `noindex` and `robots.txt` disallows 
 ## Useful Links
 
 - [Astro Documentation](https://docs.astro.build)
-- [Tailwind CSS Documentation](https://tailwindcss.com/docs)
+- [Tailwind CSS Documentation](
+)
 - [Pages CMS Documentation](https://pagescms.org/docs)
 - [React Documentation](https://react.dev)
